@@ -1,7 +1,13 @@
 //hw 5.1
 
-let counter = 20;
-while (counter <= 30) {
-    console.log("Number:" , counter);
-    counter += 0.5;
+// let counter = 20;
+// while (counter <= 30) {
+//     console.log("Number:" , counter);
+//     counter += 0.5;
+// }
+
+//hw 5.2
+
+for (let i = 10; i <= 100; i += 10) {
+    console.log(`Total: 26 * ${i} = ${26*i}`);
 }
